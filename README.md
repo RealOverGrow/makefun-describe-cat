@@ -1,8 +1,8 @@
 # Describe Your Cat in One Line
 
 [![make.fun](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
-[![Rank](https://make.fun/badge/RealOverGrow/makefun-describe-cat/rank.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
-[![Reward](https://make.fun/badge/RealOverGrow/makefun-describe-cat/reward.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
+[![Rank](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/RealOverGrow/makefun-describe-cat/rank.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
+[![Reward](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/RealOverGrow/makefun-describe-cat/reward.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
 
 One line that describes my cat — in the cat's own voice. One scene, one punch:
 Chairman Meow claims the laundry basket, shreds Sari's only interview blouse,
